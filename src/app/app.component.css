@@ -1,3 +1,4 @@
+@layer components {
 :host { display:block; --ink:#183242; --muted:#7b8d99; --line:#e7edf1; --teal:#168f83; --teal-dark:#10786e; --surface:#fff; }
 .shell { min-height:100vh; display:flex; background:#f6f8fb; }
 .sidebar { position:fixed; inset:0 auto 0 0; width:252px; padding:24px 16px 14px; background:#fff; border-right:1px solid var(--line); display:flex; flex-direction:column; z-index:3; }
@@ -112,3 +113,4 @@ button:focus-visible,input:focus-visible,select:focus-visible { outline:2px soli
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important; } }
 @media(max-width:1150px) { .sidebar{width:220px}.main{margin-left:220px;width:calc(100% - 220px)}.content{padding:24px} }
 @media(max-width:760px) { .sidebar{width:60px}.main{margin-left:60px;width:calc(100% - 60px)}.content{padding:20px 16px}.welcome-row h1{font-size:20px} }
+}
