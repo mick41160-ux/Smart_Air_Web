@@ -1,0 +1,100 @@
+<main class="min-h-screen bg-zinc-50 px-4 py-6 text-zinc-900 sm:px-8 lg:px-10">
+  <div class="mx-auto max-w-6xl">
+    <header class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-sm font-medium text-sky-700">ADMIN · ACTIVITY</p>
+        <h1 class="mt-2 text-3xl font-semibold tracking-tight">ประวัติระบบ</h1>
+        <p class="mt-2 text-zinc-500">ตรวจสอบคำสั่งแอร์ สถานะอุปกรณ์ และการแจ้งเตือน</p>
+      </div>
+      <button class="rounded-lg border border-zinc-200 bg-white px-4 py-2.5 text-sm font-medium hover:bg-zinc-50">
+        ↓ ส่งออก
+      </button>
+    </header>
+
+    <section class="mt-8 grid gap-4 sm:grid-cols-3">
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">กิจกรรมวันนี้</p>
+        <p class="mt-2 text-3xl font-semibold">36</p>
+      </article>
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">คำสั่งควบคุมแอร์</p>
+        <p class="mt-2 text-3xl font-semibold">24</p>
+      </article>
+      <article class="rounded-2xl border border-amber-200 bg-amber-50 p-5">
+        <p class="text-sm text-amber-800">แจ้งเตือน</p>
+        <p class="mt-2 text-3xl font-semibold text-amber-900">2</p>
+      </article>
+    </section>
+
+    <section class="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+      <div class="flex flex-wrap gap-3">
+        <button class="rounded-lg bg-zinc-900 px-4 py-2.5 text-sm font-medium text-white">ทั้งหมด</button>
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">คำสั่งแอร์</button>
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">แจ้งเตือน</button>
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">อุปกรณ์</button>
+        <select class="rounded-lg border border-zinc-200 bg-white px-3 py-2.5 text-sm text-zinc-600">
+          <option>24 ชั่วโมงล่าสุด</option>
+          <option>7 วันล่าสุด</option>
+          <option>30 วันล่าสุด</option>
+        </select>
+      </div>
+
+      <div class="mt-5 overflow-x-auto">
+        <table class="w-full min-w-[760px] text-left text-sm">
+          <thead class="border-b border-zinc-200 text-xs uppercase tracking-wide text-zinc-500">
+            <tr>
+              <th class="px-3 py-3 font-medium">เวลา</th>
+              <th class="px-3 py-3 font-medium">ห้อง</th>
+              <th class="px-3 py-3 font-medium">กิจกรรม</th>
+              <th class="px-3 py-3 font-medium">รายละเอียด</th>
+              <th class="px-3 py-3 font-medium">ผู้ดำเนินการ</th>
+              <th class="px-3 py-3 font-medium">สถานะ</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-100">
+            <tr>
+              <td class="px-3 py-4 text-zinc-500">10:42 น.</td>
+              <td class="px-3 py-4">ห้องปฏิบัติการ 1</td>
+              <td class="px-3 py-4 font-medium">ปรับอุณหภูมิแอร์</td>
+              <td class="px-3 py-4 text-zinc-500">24°C → 23°C</td>
+              <td class="px-3 py-4">Classroom Mode</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">สำเร็จ</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="px-3 py-4 text-zinc-500">10:18 น.</td>
+              <td class="px-3 py-4">ห้องเรียน 302</td>
+              <td class="px-3 py-4 font-medium">CO₂ สูงกว่าเกณฑ์</td>
+              <td class="px-3 py-4 text-zinc-500">1,048 ppm · เกณฑ์ 1,000 ppm</td>
+              <td class="px-3 py-4">ระบบแจ้งเตือน</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-medium text-amber-700">ตรวจสอบ</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="px-3 py-4 text-zinc-500">09:56 น.</td>
+              <td class="px-3 py-4">ห้องปฏิบัติการ 1</td>
+              <td class="px-3 py-4 font-medium">เปิดเครื่องปรับอากาศ</td>
+              <td class="px-3 py-4 text-zinc-500">ตั้งอุณหภูมิ 24°C</td>
+              <td class="px-3 py-4">สมชาย ใจดี</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">สำเร็จ</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="px-3 py-4 text-zinc-500">09:30 น.</td>
+              <td class="px-3 py-4">ห้องประชุม A</td>
+              <td class="px-3 py-4 font-medium">อุปกรณ์ออฟไลน์</td>
+              <td class="px-3 py-4 text-zinc-500">ไม่พบสัญญาณ 5 นาที</td>
+              <td class="px-3 py-4">Smart Air Controller</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-red-50 px-3 py-1 text-xs font-medium text-red-700">ผิดปกติ</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>

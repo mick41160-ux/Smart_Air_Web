@@ -1,0 +1,106 @@
+<main class="min-h-screen bg-zinc-50 px-4 py-6 text-zinc-900 sm:px-8 lg:px-10">
+  <div class="mx-auto max-w-6xl">
+    <header class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-sm font-medium text-sky-700">ADMIN · DEVICES</p>
+        <h1 class="mt-2 text-3xl font-semibold tracking-tight">อุปกรณ์</h1>
+        <p class="mt-2 text-zinc-500">สถานะอุปกรณ์ควบคุมและเซนเซอร์ที่ติดตั้งในแต่ละห้อง</p>
+      </div>
+      <button class="rounded-lg bg-zinc-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-zinc-700">
+        + เพิ่มอุปกรณ์
+      </button>
+    </header>
+
+    <section class="mt-8 grid gap-4 sm:grid-cols-3">
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">อุปกรณ์ทั้งหมด</p>
+        <p class="mt-2 text-3xl font-semibold">8</p>
+      </article>
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">ออนไลน์</p>
+        <p class="mt-2 text-3xl font-semibold text-emerald-700">7</p>
+      </article>
+      <article class="rounded-2xl border border-amber-200 bg-amber-50 p-5">
+        <p class="text-sm text-amber-800">ออฟไลน์</p>
+        <p class="mt-2 text-3xl font-semibold text-amber-900">1</p>
+      </article>
+    </section>
+
+    <section class="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+      <div class="flex flex-wrap gap-3">
+        <input
+          class="min-w-56 flex-1 rounded-lg border border-zinc-200 px-4 py-2.5 text-sm outline-none focus:border-sky-500"
+          type="search"
+          placeholder="ค้นหาชื่อหรือรหัสอุปกรณ์"
+        />
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">
+          ทุกสถานะ⌄
+        </button>
+      </div>
+
+      <div class="mt-5 overflow-x-auto">
+        <table class="w-full min-w-[720px] text-left text-sm">
+          <thead class="border-b border-zinc-200 text-xs uppercase tracking-wide text-zinc-500">
+            <tr>
+              <th class="px-3 py-3 font-medium">อุปกรณ์</th>
+              <th class="px-3 py-3 font-medium">ห้อง</th>
+              <th class="px-3 py-3 font-medium">รุ่น</th>
+              <th class="px-3 py-3 font-medium">สถานะ</th>
+              <th class="px-3 py-3 font-medium">อัปเดตล่าสุด</th>
+              <th class="px-3 py-3 text-right font-medium">จัดการ</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-100">
+            <tr>
+              <td class="px-3 py-4">
+                <p class="font-medium">Smart Air Controller</p>
+                <p class="mt-1 text-xs text-zinc-500">รหัส SA-001</p>
+              </td>
+              <td class="px-3 py-4">ห้องปฏิบัติการ 1</td>
+              <td class="px-3 py-4 text-zinc-500">ESP32 · IR</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">ออนไลน์</span>
+              </td>
+              <td class="px-3 py-4 text-zinc-500">เมื่อสักครู่</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700">รายละเอียด</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4">
+                <p class="font-medium">Smart Air Controller</p>
+                <p class="mt-1 text-xs text-zinc-500">รหัส SA-002</p>
+              </td>
+              <td class="px-3 py-4">ห้องเรียน 302</td>
+              <td class="px-3 py-4 text-zinc-500">ESP32 · IR</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">ออนไลน์</span>
+              </td>
+              <td class="px-3 py-4 text-zinc-500">เมื่อสักครู่</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700">รายละเอียด</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4">
+                <p class="font-medium">Smart Air Controller</p>
+                <p class="mt-1 text-xs text-zinc-500">รหัส SA-003</p>
+              </td>
+              <td class="px-3 py-4">ห้องประชุม A</td>
+              <td class="px-3 py-4 text-zinc-500">ESP32 · IR</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-red-50 px-3 py-1 text-xs font-medium text-red-700">ออฟไลน์</span>
+              </td>
+              <td class="px-3 py-4 text-zinc-500">10:37 น.</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700">รายละเอียด</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>

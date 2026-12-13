@@ -1,0 +1,117 @@
+<main class="min-h-screen bg-zinc-50 px-4 py-6 text-zinc-900 sm:px-8 lg:px-10">
+  <div class="mx-auto max-w-6xl">
+    <header class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-sm font-medium text-sky-700">ADMIN · USERS</p>
+        <h1 class="mt-2 text-3xl font-semibold tracking-tight">ผู้ใช้และสิทธิ์</h1>
+        <p class="mt-2 text-zinc-500">ตรวจสอบคำขอและดูสิทธิ์การเข้าถึงห้อง</p>
+      </div>
+      <button class="rounded-lg bg-zinc-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-zinc-700">
+        + เชิญผู้ใช้
+      </button>
+    </header>
+
+    <section class="mt-8 grid gap-4 sm:grid-cols-3">
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">ผู้ใช้ทั้งหมด</p>
+        <p class="mt-2 text-3xl font-semibold">24</p>
+      </article>
+      <article class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+        <p class="text-sm text-zinc-500">ผู้ใช้ทั่วไป</p>
+        <p class="mt-2 text-3xl font-semibold">21</p>
+      </article>
+      <article class="rounded-2xl border border-amber-200 bg-amber-50 p-5">
+        <p class="text-sm text-amber-800">รออนุมัติ</p>
+        <p class="mt-2 text-3xl font-semibold text-amber-900">3</p>
+      </article>
+    </section>
+
+    <section class="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+      <div class="flex flex-wrap gap-3">
+        <input
+          class="min-w-56 flex-1 rounded-lg border border-zinc-200 px-4 py-2.5 text-sm outline-none focus:border-sky-500"
+          type="search"
+          placeholder="ค้นหาชื่อหรืออีเมล"
+        />
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">
+          ทุกสถานะ⌄
+        </button>
+      </div>
+
+      <div class="mt-5 overflow-x-auto">
+        <table class="w-full min-w-[760px] text-left text-sm">
+          <thead class="border-b border-zinc-200 text-xs uppercase tracking-wide text-zinc-500">
+            <tr>
+              <th class="px-3 py-3 font-medium">ผู้ใช้</th>
+              <th class="px-3 py-3 font-medium">บทบาท</th>
+              <th class="px-3 py-3 font-medium">ห้องที่เข้าถึง</th>
+              <th class="px-3 py-3 font-medium">สถานะ</th>
+              <th class="px-3 py-3 text-right font-medium">จัดการ</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-100">
+            <tr>
+              <td class="px-3 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-10 place-items-center rounded-full bg-sky-100 font-semibold text-sky-800">พ</span>
+                  <div>
+                    <p class="font-medium">พิมพ์ชนก แสงดี</p>
+                    <p class="mt-1 text-xs text-zinc-500">pimchanok@msu.ac.th</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-3 py-4">ผู้ใช้ทั่วไป</td>
+              <td class="px-3 py-4 text-zinc-500">2 ห้อง</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">อนุมัติแล้ว</span>
+              </td>
+              <td class="px-3 py-4 text-right">
+                <button class="font-medium text-sky-700">จัดการสิทธิ์</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-10 place-items-center rounded-full bg-violet-100 font-semibold text-violet-800">ธ</span>
+                  <div>
+                    <p class="font-medium">ธนกฤต วัฒนชัย</p>
+                    <p class="mt-1 text-xs text-zinc-500">thanakrit@msu.ac.th</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-3 py-4">ผู้ใช้ทั่วไป</td>
+              <td class="px-3 py-4 text-zinc-500">ยังไม่ได้กำหนด</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-medium text-amber-700">รออนุมัติ</span>
+              </td>
+              <td class="px-3 py-4 text-right">
+                <button class="rounded-lg bg-zinc-900 px-3 py-2 text-xs font-medium text-white">ตรวจสอบ</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="grid size-10 place-items-center rounded-full bg-zinc-100 font-semibold text-zinc-700">ส</span>
+                  <div>
+                    <p class="font-medium">สมชาย ใจดี</p>
+                    <p class="mt-1 text-xs text-zinc-500">somchai@msu.ac.th</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-3 py-4">ผู้ดูแลระบบ</td>
+              <td class="px-3 py-4 text-zinc-500">ทุกห้อง</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">อนุมัติแล้ว</span>
+              </td>
+              <td class="px-3 py-4 text-right">
+                <button class="font-medium text-sky-700">ดูโปรไฟล์</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>

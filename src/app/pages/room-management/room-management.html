@@ -1,0 +1,93 @@
+<main class="min-h-screen bg-zinc-50 px-4 py-6 text-zinc-900 sm:px-8 lg:px-10">
+  <div class="mx-auto max-w-6xl">
+    <header class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-sm font-medium text-sky-700">ADMIN · ROOMS</p>
+        <h1 class="mt-2 text-3xl font-semibold tracking-tight">จัดการห้อง</h1>
+        <p class="mt-2 text-zinc-500">จัดการห้องและอุปกรณ์ควบคุมที่ติดตั้ง</p>
+      </div>
+      <button class="rounded-lg bg-zinc-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-zinc-700">
+        + เพิ่มห้อง
+      </button>
+    </header>
+
+    <section class="mt-8 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+      <div class="flex flex-wrap gap-3">
+        <input
+          class="min-w-56 flex-1 rounded-lg border border-zinc-200 px-4 py-2.5 text-sm outline-none focus:border-sky-500"
+          type="search"
+          placeholder="ค้นหาชื่อห้องหรืออาคาร"
+        />
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">
+          ทุกสถานะ⌄
+        </button>
+        <button class="rounded-lg border border-zinc-200 px-4 py-2.5 text-sm text-zinc-600">
+          ทุกอาคาร⌄
+        </button>
+      </div>
+
+      <div class="mt-5 overflow-x-auto">
+        <table class="w-full min-w-[700px] text-left text-sm">
+          <thead class="border-b border-zinc-200 text-xs uppercase tracking-wide text-zinc-500">
+            <tr>
+              <th class="px-3 py-3 font-medium">ห้อง</th>
+              <th class="px-3 py-3 font-medium">อาคาร / ชั้น</th>
+              <th class="px-3 py-3 font-medium">อุปกรณ์</th>
+              <th class="px-3 py-3 font-medium">สถานะ</th>
+              <th class="px-3 py-3 font-medium">คุณภาพอากาศ</th>
+              <th class="px-3 py-3 text-right font-medium">จัดการ</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-100">
+            <tr>
+              <td class="px-3 py-4 font-medium">ห้องปฏิบัติการ 1</td>
+              <td class="px-3 py-4 text-zinc-500">วิทยบริการ · ชั้น 2</td>
+              <td class="px-3 py-4 text-zinc-500">SA-001</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
+                  เปิดใช้งาน
+                </span>
+              </td>
+              <td class="px-3 py-4 text-emerald-700">ดีมาก</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700 hover:text-sky-900">แก้ไข</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4 font-medium">ห้องเรียน 302</td>
+              <td class="px-3 py-4 text-zinc-500">วิทยบริการ · ชั้น 3</td>
+              <td class="px-3 py-4 text-zinc-500">SA-002</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700">
+                  เปิดใช้งาน
+                </span>
+              </td>
+              <td class="px-3 py-4 text-amber-700">เฝ้าระวัง</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700 hover:text-sky-900">แก้ไข</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="px-3 py-4 font-medium">ห้องประชุม A</td>
+              <td class="px-3 py-4 text-zinc-500">วิทยบริการ · ชั้น 1</td>
+              <td class="px-3 py-4 text-zinc-500">SA-003</td>
+              <td class="px-3 py-4">
+                <span class="rounded-full bg-zinc-100 px-3 py-1 text-xs font-medium text-zinc-600">
+                  ปิดปรับปรุง
+                </span>
+              </td>
+              <td class="px-3 py-4 text-red-700">อุปกรณ์ออฟไลน์</td>
+              <td class="px-3 py-4 text-right">
+                <button class="text-sm font-medium text-sky-700 hover:text-sky-900">แก้ไข</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="mt-4 text-sm text-zinc-500">แสดง 3 จาก 8 ห้อง</p>
+    </section>
+  </div>
+</main>

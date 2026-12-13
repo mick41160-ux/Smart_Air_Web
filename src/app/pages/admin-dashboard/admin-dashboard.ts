@@ -1,0 +1,10 @@
+import { Component } from '@angular/core';
+
+@Component({
+  imports: [],
+  selector: 'admin-dashboard',
+  styleUrl: './admin-dashboard.css',
+  templateUrl: './admin-dashboard.html',
+})
+export class AdminDashboard {
+}
